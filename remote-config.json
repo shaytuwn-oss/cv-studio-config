@@ -1,0 +1,21 @@
+{
+  "latest_version": "1.2.0",
+  "min_supported_version": "1.0.0",
+  "force_update": false,
+  "maintenance_mode": false,
+  "maintenance_title": "التطبيق قيد الصيانة",
+  "maintenance_message": "التطبيق حالياً في الصيانة لتحسين الأداء وإضافة ميزات جديدة. نعتذر عن الإزعاج.",
+  "maintenance_end_at": "2026-12-31T18:30:00Z",
+  "bypass_emails": [
+    "shaytuwn@gmail.com"
+  ],
+  "update_title": "تحديث مطلوب",
+  "update_message": "يرجى تحديث التطبيق للاستمرار في استخدام أحدث القوالب والميزات.",
+  "download_url": "https://github.com/shaytuwn-oss/cv-studio-config/releases/latest",
+  "disabled_features": [],
+  "feature_flags": {
+    "enable_auto_fit": true,
+    "enable_page_guides": true,
+    "announcement_text": ""
+  }
+}
