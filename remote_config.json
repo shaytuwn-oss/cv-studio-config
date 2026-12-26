@@ -1,7 +1,7 @@
 {
   "latest_version": "1.3.1",
   "min_supported_version": "1.3.0",
-  "maintenance_mode": true,
+  "maintenance_mode": false,
   "maintenance_title": "التطبيق قيد الصيانة",
   "maintenance_message": "التطبيق حالياً في الصيانة لتحسين الأداء وإضافة ميزات جديدة. نعتذر عن الإزعاج.",
   "maintenance_end_at": "2026-12-31T18:30:00Z",
@@ -22,10 +22,10 @@
   "app_id": "com.cvstudio.app",
   "min_version_code": 5,
   "latest_version_code": 8,
-  "maintenance": true,
+  "maintenance": false,
   "maintenance_message_ar": "التطبيق حالياً في الصيانة لتحسين الأداء وإضافة ميزات جديدة. نعتذر عن الإزعاج.",
   "apk_url": "https://github.com/shaytuwn-oss/cv-studio-config/releases/latest",
-  "force_update": false,
+  "force_update": true,
   "announcement": {
     "enabled": false,
     "title": "",
