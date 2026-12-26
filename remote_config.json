@@ -20,8 +20,8 @@
     "announcement_text": ""
   },
   "app_id": "com.cvstudio.app",
-  "min_version_code": 1,
-  "latest_version_code": 9,
+  "min_version_code": 9,
+  "latest_version_code": 10,
   "maintenance": false,
   "maintenance_message_ar": "التطبيق حالياً في الصيانة لتحسين الأداء وإضافة ميزات جديدة. نعتذر عن الإزعاج.",
   "apk_url": "https://github.com/shaytuwn-oss/cv-studio-config/releases/latest",
